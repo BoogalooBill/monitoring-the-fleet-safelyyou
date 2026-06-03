@@ -15,7 +15,7 @@ This will print to the terminal console that the server application is running o
 
 ## Solution
 
-### First attempt
+### First Attempt
 
 In this version of the solution, there is no separation of concerns - everything is defined within the main.go file. Additionally, the API makes use of two global variables: the map `devices`, which is a map of the DeviceMetrics struct, and `mut`, which is a mutex for locking/unlocking access to the map.
 
@@ -63,7 +63,7 @@ Thus, overall time complexity would be `O(n) + O(1) = O(n + 1) = O(n)`.
 For space, the only things kept in memory is the `devices` map. Within each value in the `devices` map, there is also the `UploadTimes` slice. The `devices` map would use `O(n)` space with `n = number of devices in devices.csv`, and each value within the map would use `O(m)` space, where `m = size of UploadTimes slice`. Thus, overall space complexity for this solution would `O(n*m)`
 
 
-### Second Solution
+### Second Attempt
 
 The second solution operates mostly the same as the previous solution, with a few key optimizations and changes:
 
