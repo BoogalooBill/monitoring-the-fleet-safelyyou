@@ -1,3 +1,17 @@
+# Monitoring the Fleet: SafelyYou Coding Challenge
+
+This repository documents two attempts at a solution for SafelyYou's coding challenge: **Monitoring the Fleet**
+
+## Installation
+
+All these solution need is an installation of Golang. The specific version used to test these solutions was v1.26.3, but any version >= 1.22 should be fine. 
+
+To run the application, all you need to do is navigate to the appropriate directory of the solution and run the following command in your terminal:
+
+`go run main.go`
+
+This will print to the terminal console that the server application is running on the designated port. From there, you can call the API endpoints using `curl` or Postman, or use the supplied device simulator to simulate requests to the API.
+
 
 ## Solution
 
